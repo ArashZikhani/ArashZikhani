@@ -43,7 +43,7 @@ I'm currently building:
 
 ## 📫 Connect with Me
 
-- **Portfolio**: [https://arashzikhani.dev](https://arashzikhani.dev) ← لینک سایت خودت
+- **Portfolio**: [https://arashzikhani.dev](https://arashzikhani.dev) 
 - **Instagram**: [@arashe.z](https://instagram.com/arashe.z)
 - **Telegram**: [@Arashe_Z](https://t.me/Arashe_Z)
 
